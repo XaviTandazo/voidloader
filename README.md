@@ -1,4 +1,3 @@
-@"
 # Voidloader
 
 Aplicacion Python para analizar y descargar contenido de YouTube
