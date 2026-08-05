@@ -561,11 +561,3 @@ Se recomienda descargar solamente contenido propio, contenido con permiso del au
 Desarrollado por **Xavier Tandazo**.
 
 GitHub: `XaviTandazo`
-
----
-
-## Licencia
-
-Este proyecto puede distribuirse bajo la licencia MIT.
-
-Para incluirla, crea un archivo llamado `LICENSE` en la raiz del proyecto.
