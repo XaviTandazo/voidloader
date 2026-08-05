@@ -28,22 +28,6 @@ La aplicacion utiliza `yt-dlp` para obtener y descargar los recursos de YouTube,
 
 ---
 
-## Captura de la aplicacion
-
-Puedes agregar una captura dentro de una carpeta llamada `assets`:
-
-```text
-assets/voidloader-interface.png
-```
-
-Luego mostrarla en este README con:
-
-```markdown
-![Interfaz de Voidloader](assets/voidloader-interface.png)
-```
-
----
-
 ## Tecnologias utilizadas
 
 | Tecnologia | Funcion |
